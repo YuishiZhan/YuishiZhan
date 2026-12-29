@@ -45,4 +45,4 @@ Current Learning Goals
 * Learn detection engineering
 * Build hands-on cybersecurity projects
 
-All projects in this portfolio are educational and use simulated or authorised data. Переведи 
+All projects in this portfolio are educational and use simulated or authorised data.
