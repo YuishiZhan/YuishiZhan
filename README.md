@@ -4,7 +4,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 I'm a cybersecurity student focused on defensive security, 
 security monitoring, and log analysis.
